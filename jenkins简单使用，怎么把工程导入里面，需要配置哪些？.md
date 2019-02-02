@@ -1,3 +1,6 @@
+### 深入的知识请参见jenkins官网或google
+https://jenkins.io/doc/
+
 #### 本机安装Jenkins环境
 >+ 参见官网https://jenkins.io/download/下载Jenkins.war包
 >+ 进入jenkins.war所在目录，输入java -jar jenkins.war进行安装
